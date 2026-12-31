@@ -6,7 +6,7 @@ down a gully to the south.  A road runs up a small hill
 to the west.
 -----
 WEST     2
-UP       4
+UP       4/KEYS
 NORTH    3
 IN       3
 
